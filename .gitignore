@@ -1,0 +1,4 @@
+__pycache__/
+conjured/
+.venv/
+.DS_Store
